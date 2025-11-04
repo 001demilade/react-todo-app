@@ -115,6 +115,19 @@ body {
   color: #d1c4ff;
 }
 
+/* .Todo svg{
+  cursor: pointer;
+  font-size: 1.1rem;
+  margin-left: 0.6rem;
+  color: #4b0082;
+  transition: 0.3s;
+}
+
+.Todo svg:hover{
+  color: #b344ff;
+  transform: scale(1.2);
+} */
+
 @keyframes shine {
   0%{ background-position: 0% 50%; }
   100%{ background-position: 100% 50%; }
@@ -127,9 +140,57 @@ body {
   text-transform: uppercase;
   letter-spacing: 0.5px;
   background: linear-gradient(90deg, #ffb6ff, #b344ff, #ffb6ff);
+  background-clip: text;
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-size: 200% auto;
   animation: shine 3s linear infinite;
-  margin-bottom: rem;
+  margin-bottom: 1rem;
+}
+
+@media (max-width: 768px) {
+  .TodoWrapper {
+    width: 85%;
+    padding: 1.5rem;
+  }
+
+  .todo-input {
+    min-width: 150px;
+    font-size: 0.95rem;
+  }
+
+  .todo-btn {
+   font-size: 0.95rem;
+   padding: 0.6rem 1rem;
+  }
+
+  .Todo {
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .TodoWrapper {
+    width: 95%;
+    padding: 1rem;
+  }
+
+  .TodoForm {
+   flex-direction: column;
+   align-items: center;
+  }
+
+  .todo-input,
+  .todo-btn {
+    width: 100%;
+  }
+
+  .Todo {
+   flex-direction: column;
+    align-items: flex-start;
+  }
+
+  /* .Todo svg{
+    margin: 0.3rem 0;
+  } */
 }
